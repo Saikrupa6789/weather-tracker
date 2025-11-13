@@ -1,0 +1,80 @@
+.weather-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 25px 40px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(10px);
+  width: 350px;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.weather-card:hover {
+  transform: translateY(-5px);
+}
+
+.weather-card h2 {
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.weather-emoji {
+  font-size: 3.5rem;
+  margin: 15px 0;
+}
+
+.temp {
+  font-size: 2.2rem;
+  font-weight: 600;
+}
+
+.condition {
+  text-transform: capitalize;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.details p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+}
+
+/* Sliding Details Panel */
+.slide-details {
+  position: absolute;
+  bottom: -100%;
+  left: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  color: #f5f5f5;
+  padding: 20px 0;
+  text-align: justify;
+  border-radius: 20px;
+  transition: bottom 0.4s ease;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.weather-card.hovered .slide-details {
+  bottom: 0;
+}
+
+.slide-details p {
+  text-indent: 15px;
+  margin: 0;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
